@@ -17,7 +17,7 @@ Google Tango is a tablet that features RGBD sensing that can be used to map indo
 
     We have smart glasses (reconjet) and Google Tango in the lab.
 
-4. Negotiating obstacles for the visually impaired project. Loose requirements, based on description are to,
+4. Negotiating obstacles for the visually impaired project. Loose requirements, based on description, are to,
    * The primary objective in this project is to design and build a prototype system that the visually impaired could “wear”, that will warn users about various kinds of obstacles that could harm them.
    * These obstacles could be stationary or moving, and need not be touching the floor. Obstacles may also include holes, steps, uneven terrain, etc.
    *  The device could include a mapping capability that can be used to help guide the user to a predetermined location.
