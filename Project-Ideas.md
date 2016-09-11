@@ -28,3 +28,9 @@
    *  The device could include a mapping capability that can be used to help guide the user to a predetermined location.
    *  The device could help the user perform tasks in which somewhat precise placement is important. For example, help the user pour a liquid into a container.
    * The device could help users locate specific objects.
+
+**Sub-problems**
+
+1. I read somewhere in 4 lines of code (matlab code) someone was able to take a audio file of 3 people speaking simultaneously and split it into  an audio file for each speaker.  There are probably some interesting apps we could make with this but I'm not sure if the number of speakers has to be 3 or known ahead of time.
+
+2. Ultimately if we use computer vision I think one interesting problem would be if two pictures are taken of the same say room and you don't think anything has happened in the room can the computer detect if there was a change to the room.  For instance if it's a library and now one book is missing can you detect this.  I think something like this can be done and there should be a lot of potential applications for it.  But I'd probably ask a researcher if he thinks it's feasible before going further.
