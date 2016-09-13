@@ -29,6 +29,12 @@
    *  The device could help the user perform tasks in which somewhat precise placement is important. For example, help the user pour a liquid into a container.
    * The device could help users locate specific objects.
 
+5. I was looking into video processing and big data for things like determining where customers go within stores the most and that seems interesting to create a heat map of foot traffic or something along those lines.
+
+6. I don't know if you guys have heard of Demis Hassabis but he's the guy who formed deepMind and got bought out for a couple hundred million dollars.  He used re-inforcement learning to write a single machine learning algorithm that could play 34 different video games and about half of them at the expert level.  His papers don't look that difficult to understand.  
+
+    So our goal I think would be cool to use machine vision to guide a drone in making certain decisions using the algorithms from DeepMind.  Something as simple as a drone that flies around after you've left the house and makes sure none of the lights or the oven has been left on in the house.  It could see you leave the house and once it sees this it gets flies in the air and performs its task.
+
 **Sub-problems**
 
 1. I read somewhere in 4 lines of code (matlab code) someone was able to take a audio file of 3 people speaking simultaneously and split it into  an audio file for each speaker.  There are probably some interesting apps we could make with this but I'm not sure if the number of speakers has to be 3 or known ahead of time.
